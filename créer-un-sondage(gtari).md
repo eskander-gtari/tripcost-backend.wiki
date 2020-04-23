@@ -9,6 +9,7 @@ Je peux ajouter tous les membres d'une session de formation, à choisir dans une
 La liste déroulante contient les sessions actuellement en cours.
 Une fois créé, le sondage apparait dans la liste de mes sondages.
 ## Diagramme de séquence
+![](https://github.com/eskander-gtari/tripcost-backend/issues/1#issue-605298662)
 # Lister mes sondages
 En tant que membre, je peux lister mes sondages, si bien que j'ai une sorte de tableau de bord.
 
