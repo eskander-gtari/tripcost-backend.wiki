@@ -1,10 +1,12 @@
 # Créer un sondage (Eskander)
-En tant que membre, je peux créer un sondage, si bien que je peux faire le point sur une situation.
+En tant que membre, je peux créer un*  sondage, si bien que je peux faire le point sur une situation.
 
 ## Tests d'acceptation
 Je dois saisir l'objet du sondage (question posée), la note maximum permise (10 par exemple, ou 1 pour une réponse oui/non), la date butoir pour la réponse, et la liste des membres à sonder.
 La date butoir est postérieure à l'instant présent.
 Je peux ajouter un membre à sonder par suggestion de saisie sur son prénom ou son nom.
+
+***
 Je peux ajouter tous les membres d'une session de formation, à choisir dans une liste déroulante.
 La liste déroulante contient les sessions actuellement en cours.
 Une fois créé, le sondage apparait dans la liste de mes sondages.
