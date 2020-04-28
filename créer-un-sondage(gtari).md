@@ -28,7 +28,7 @@ Pour les sondages oui/non, elle affiche la proportion de oui et de non.
 La liste est triée du plus récent sondage au plus ancien.
 
 ## Diagramme de séquence
-
+![](https://user-images.githubusercontent.com/58818724/80435815-d4695e00-88fd-11ea-9a7f-ecc79edb83ab.png)
 # Répondre à un sondage
 En tant que membre, je peux répondre à un sondage, si bien que les résultats en sont obtenus en temps réel.
 
