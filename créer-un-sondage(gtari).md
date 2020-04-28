@@ -28,7 +28,7 @@ Pour les sondages oui/non, elle affiche la proportion de oui et de non.
 La liste est triée du plus récent sondage au plus ancien.
 
 ## Diagramme de séquence
-![](https://github.com/eskander-gtari/tripcost-backend/commit/bf8436c3ea79d719dbd3db909cc03cf693d3bdda#commitcomment-38786571)
+
 # Répondre à un sondage
 En tant que membre, je peux répondre à un sondage, si bien que les résultats en sont obtenus en temps réel.
 
